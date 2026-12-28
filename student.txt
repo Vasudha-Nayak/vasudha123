@@ -1,2 +1,3 @@
 Name : Vasudha
 USN : NNM23CS227
+College : NMAMIT
